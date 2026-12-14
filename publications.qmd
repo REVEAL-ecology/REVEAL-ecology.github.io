@@ -1,0 +1,34 @@
+---
+title: "Publications"
+editor: visual
+---
+
+------------------------------------------------------------------------
+
+title: "Publications"
+
+------------------------------------------------------------------------
+
+## Reveal Publications
+
+Publications from the REVEAL project will be added here
+
+## Previous relevant publications
+
+Williamson, D.R., Prestø, T., Westergaard, K.B., Trascau, B.M., Vange, V., Hassel, K., Koch, W. and Speed, J.D.M., (2026). Long‐term trends in global flowering phenology. New Phytologist, 251(2), pp.707-720.
+
+\[Download PDF\](publications/pdfs/Williamson et al 2025. Long term trends global flowering phenology NewPhyt.pdf){download="Long term trends global flowering.pdf"} \|
+\[DOI\](https://doi.org/10.1111/nph.70139)
+
+
+Williamson, D.R., Vange, V., Prestø, T., Brobakk, T.E., Ramfjord, H., González Roldán, N. and Speed, J.D.M. (2026). Flowering phenology of herbarium specimens reveals century‐scale shifts in allergenic pollen seasonality. *Plants, People, Planet*.
+
+\[Download PDF\](publications/pdfs/Williamson et al 2026 Flowerings phenology of herbarium specimens reveals century-scale shifts in allegernic pollen seasonality.pdf){download="pollen seasonality.pdf"} \|
+
+\[DOI\](https://doi.org/10.1002/ppp3.70289)
+
+Williamson D.R., Hartop E. & Speed J.D.M. (2026) Learning from Digital Collections: Digitisation and Machine Learning for Large-Scale Museum Studies. Biodiversity Information Science and Standards 10: e183404 
+
+\[Download PDF\](publications/pdfs/Williamson Hartop Speed 2026 Learning from digital collections machine learning museum studies BISS.pdf)
+
+\[DOI\](https://doi.org/10.3897/biss.10.183404)

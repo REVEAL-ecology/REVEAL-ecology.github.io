@@ -7,5 +7,11 @@
   },
   "people.qmd": {
     "people.html": "951121d7"
+  },
+  "publications.qmd": {
+    "publications.html": "9b63b6de"
+  },
+  "research.qmd": {
+    "research.html": "dbd1fd5d"
   }
 }

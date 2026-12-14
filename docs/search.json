@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Research updates will appear here"
+  },
+  {
     "objectID": "people.html",
     "href": "people.html",
     "title": "People",
@@ -18,7 +25,7 @@
     "href": "people.html#collaborators",
     "title": "People",
     "section": "Collaborators",
-    "text": "Collaborators\n\nAssociate Professor Heather Kharouba\nUniversity of Ottawa\nKharouba is a leading researcher studying global change impacts on biodiversity. She focuses on phenological dynamics, plant-herbivore interactions and mismatches and is experienced in using natural history collections to address ecological questions.\n###Emily Meineke\nAssistant Professor University of California Davis (UCD)\nMeineke has a wealth of experience in using natural history collections for ecological analyses, including plant-herbivore interactions and phenology. She will bring vital expertise in using machine learning to annotate herbarium images for ecological inference to the project and was a collaborator in developing the exhibition “Thoreau’s flowers” that will be used as a basis for the museum exhibition planned as dissemination in this project.\n###Kristine B. Westergaard\nAssociate Professor NTNU Department of Natural History\nWestergaard is a highly experienced botanist and curator of the vascular plant herbarium TRH. Westergaard has extensive experience analysing large multispecies datasets on plant diversity in both biosystematics and vegetation ecology. She will also bring expertise in communicating research to a wider audience.\n###David R. Williamson Postdoc/Researcher NTNU Department of Natural History\nWilliamson is a data scientist with focus on machine vision. Williamson is an early career scientist with clear expertise in applying machine learning to images of biological specimens, including images of natural history specimens. He will be engaged as a researcher at in this project at NTNU and will visit UCD.\n###Frode Ødegaard\nAssociate Professor NTNU Department of Natural History\nØdegaard is an experienced entomologist with field and natural history collection experience. His research and outreach activities span tropical to tundra ecosystems and he has a lot of experience with popular dissemination of science.\n###PhD student (to be appointed)\nThe PhD student will be engaged at NTNU and visiting Ottawa. The appointed candidate for this position will have a strong ecological profile with expertise in spatial-temporal analysis of species abundance patterns. Take contact if this might be you!"
+    "text": "Collaborators\n\nHeather Kharouba\nAssociate Professor University of Ottawa\nKharouba is a leading researcher studying global change impacts on biodiversity. She focuses on phenological dynamics, plant-herbivore interactions and mismatches and is experienced in using natural history collections to address ecological questions.\n\n\nEmily Meineke\nAssistant Professor University of California Davis (UCD)\nMeineke has a wealth of experience in using natural history collections for ecological analyses, including plant-herbivore interactions and phenology. She will bring vital expertise in using machine learning to annotate herbarium images for ecological inference to the project and was a collaborator in developing the exhibition “Thoreau’s flowers” that will be used as a basis for the museum exhibition planned as dissemination in this project.\n\n\nKristine B. Westergaard\nAssociate Professor NTNU Department of Natural History\nWestergaard is a highly experienced botanist and curator of the vascular plant herbarium TRH. Westergaard has extensive experience analysing large multispecies datasets on plant diversity in both biosystematics and vegetation ecology. She will also bring expertise in communicating research to a wider audience.\n\n\nDavid R. Williamson\nPostdoc/Researcher NTNU Department of Natural History\nWilliamson is a data scientist with focus on machine vision. Williamson is an early career scientist with clear expertise in applying machine learning to images of biological specimens, including images of natural history specimens. He will be engaged as a researcher at in this project at NTNU and will visit UCD.\n\n\nFrode Ødegaard\nAssociate Professor NTNU Department of Natural History\nØdegaard is an experienced entomologist with field and natural history collection experience. His research and outreach activities span tropical to tundra ecosystems and he has a lot of experience with popular dissemination of science.\n\n\nPhD student (to be appointed)\nThe PhD student will be engaged at NTNU and visiting Ottawa. The appointed candidate for this position will have a strong ecological profile with expertise in spatial-temporal analysis of species abundance patterns. Take contact if this might be you!"
   },
   {
     "objectID": "about.html",
@@ -40,5 +47,26 @@
     "title": "REVEAL",
     "section": "",
     "text": "Natural history collections are archives of life on earth. Billions of specimens collected over hundreds of years and from around the world provide a record of how nature has changed over time. Human-caused climate change has been going on for hundreds of years. Natural history collections, many of which are now digitalized, imaged and available online, are the best source of information to reveal how changing climate has affected nature across the planet.\nIn this project we will use computer vision and machine vision to analyse millions of images of specimens from around the world. We will extract key ecological information from these images, such as flowering dates of plants and interactions between species such as insect damage on leaves. This will allow us to reconstruct seasonal patterns across centuries and across the world. As climate change shifts the seasonal patterns of species, there is a major risk that species will no longer align in activity patterns, meaning that pollinating insects will miss flowers, and insect-eating birds will miss their food, potentially leading to ecological breakdown. We will investigate how the timing of plants, insects and migratory birds has shifted in response to changing climatic conditions over hundreds of years and worldwide.\nThe REVEAL project’s overall aims are to quantify the sensitivity of ecosystems around the world to climate change, identify which regions are most at risk, and predict future tipping points. By combining museum collections with computer vision and ecological analyses, we will gain a new window into both the past and future of life on Earth, revealing how our planet’s ecosystems respond to a changing climate on a global scale."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "title: “Publications”"
+  },
+  {
+    "objectID": "publications.html#reveal-publications",
+    "href": "publications.html#reveal-publications",
+    "title": "Publications",
+    "section": "Reveal Publications",
+    "text": "Reveal Publications\nPublications from the REVEAL project will be added here"
+  },
+  {
+    "objectID": "publications.html#previous-relevant-publications",
+    "href": "publications.html#previous-relevant-publications",
+    "title": "Publications",
+    "section": "Previous relevant publications",
+    "text": "Previous relevant publications\nWilliamson, D.R., Prestø, T., Westergaard, K.B., Trascau, B.M., Vange, V., Hassel, K., Koch, W. and Speed, J.D.M., (2026). Long‐term trends in global flowering phenology. New Phytologist, 251(2), pp.707-720.\n[Download PDF](publications/pdfs/Williamson et al 2025. Long term trends global flowering phenology NewPhyt.pdf){download=“Long term trends global flowering.pdf”} | [DOI](https://doi.org/10.1111/nph.70139)\nWilliamson, D.R., Vange, V., Prestø, T., Brobakk, T.E., Ramfjord, H., González Roldán, N. and Speed, J.D.M. (2026). Flowering phenology of herbarium specimens reveals century‐scale shifts in allergenic pollen seasonality. Plants, People, Planet.\n[Download PDF](publications/pdfs/Williamson et al 2026 Flowerings phenology of herbarium specimens reveals century-scale shifts in allegernic pollen seasonality.pdf){download=“pollen seasonality.pdf”} |\n[DOI](https://doi.org/10.1002/ppp3.70289)\nWilliamson D.R., Hartop E. & Speed J.D.M. (2026) Learning from Digital Collections: Digitisation and Machine Learning for Large-Scale Museum Studies. Biodiversity Information Science and Standards 10: e183404\n[Download PDF](publications/pdfs/Williamson Hartop Speed 2026 Learning from digital collections machine learning museum studies BISS.pdf)\n[DOI](https://doi.org/10.3897/biss.10.183404)"
   }
 ]
