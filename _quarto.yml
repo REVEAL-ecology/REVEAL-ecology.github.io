@@ -4,15 +4,20 @@ project:
 
 website:
   title: "REVEAL"
+
+  description: >
+    Revealing global-scale climate sensitivity of ecological
+    processes using natural history collections
+
   navbar:
-     background: "#064735"
-     foreground: "#FFFFFF"
-     pinned: true
-    
+    background: "#064735"
+    foreground: "#FFFFFF"
+    pinned: true
+
     logo: images/RevealLogo.png
     logo-alt: "REVEAL project logo"
     title: false
-    
+
     left:
       - href: index.qmd
         text: Home
@@ -28,9 +33,7 @@ website:
         text: News
       - href: contact.qmd
         text: Contact
-  description: >
-    Revealing global-scale climate sensitivity of ecological processes using natural history collections
-    
+
 format:
   html:
     theme: cosmo
