@@ -1,1 +1,110 @@
 /* css styles */
+/* ===================================
+   REVEAL WEBSITE COLOUR SCHEME
+   =================================== */
+
+/* Colour definitions */
+
+:root {
+  --reveal-green: #234B3A;
+  --reveal-sage: #8BAA91;
+  --reveal-cream: #F8F7F3;
+  --reveal-gold: #C4A46A;
+  --reveal-charcoal: #303A32;
+}
+
+
+/* Main page */
+
+body {
+  background-color: var(--reveal-cream);
+  color: var(--reveal-charcoal);
+  font-family: Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+
+/* Navigation bar */
+
+.navbar {
+  background-color: var(--reveal-green);
+}
+
+.navbar .nav-link {
+  color: white;
+}
+
+.navbar .nav-link:hover {
+  color: var(--reveal-gold);
+}
+
+
+/* Headings */
+
+h1, h2, h3, h4 {
+  color: var(--reveal-green);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--reveal-sage);
+}
+
+
+/* Links */
+
+main a {
+  color: var(--reveal-green);
+  text-decoration-color: var(--reveal-sage);
+}
+
+main a:hover {
+  color: #367A5A;
+}
+
+
+/* Navigation logo */
+
+.navbar-logo {
+  max-height: 55px;
+  width: auto;
+}
+
+
+/* Highlighted sections */
+
+.research-highlight {
+  background-color: #E4EDE5;
+  padding: 35px;
+  border-radius: 10px;
+  margin: 30px 0;
+}
+
+
+/* Buttons */
+
+.btn-primary {
+  background-color: var(--reveal-green);
+  border-color: var(--reveal-green);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #367A5A;
+  border-color: #367A5A;
+}
+
+
+/* Footer */
+
+.nav-footer {
+  background-color: var(--reveal-green);
+  color: white;
+}
