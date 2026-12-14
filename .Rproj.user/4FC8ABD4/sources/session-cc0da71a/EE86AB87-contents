@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "REVEAL"
+  navbar:
+    logo: images/reveal-logo.png
+    logo-alt: "REVEAL project logo"
+    
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: people.qmd
+        text: People
+      - href: publications.qmd
+        text: Publications
+      - href: code.qmd
+        text: Data & Code
+      - href: news.qmd
+        text: News
+      - href: contact.qmd
+        text: Contact
+  description: >
+    Revealing global-scale climate sensitivity of ecological processes using natural history collections
+    
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
