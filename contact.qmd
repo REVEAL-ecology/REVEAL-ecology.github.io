@@ -10,7 +10,7 @@ NTNU University Museum
 Norwegian University of Science and Technology
 Trondheim, Norway
 
-[Webpage] (https://www.ntnu.edu/employees/james.speed)
+[Webpage](https://www.ntnu.edu/employees/james.speed)
 Email: [james.speed@ntnu.no] (james.speed@ntnu.no)
 Phone: +47 +4773592251
 

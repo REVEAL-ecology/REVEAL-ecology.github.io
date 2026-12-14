@@ -42,4 +42,5 @@ Link to data and code to follow
 
 
 ![Euphaedra zaddachi collected in Malawi Museum of Comparative Zoology, Harvard University.](images/lepidoptera_malawi.png){#fig-herbarium width="100%"}
-[Link to specimen] (https://www.gbif.org/occurrence/search?view=gallery&taxonKey=6KD&taxonKey=B6L67&basisOfRecord=PRESERVED_SPECIMEN&continent=AFRICA&country=MW&entity=o_3042577699)
+
+[Link to specimen](https://www.gbif.org/occurrence/search?view=gallery&taxonKey=6KD&taxonKey=B6L67&basisOfRecord=PRESERVED_SPECIMEN&continent=AFRICA&country=MW&entity=o_3042577699)
