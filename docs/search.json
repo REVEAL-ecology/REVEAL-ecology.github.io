@@ -4,21 +4,21 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Research updates will appear here"
+    "text": "Research updates will appear here soon"
   },
   {
     "objectID": "people.html",
     "href": "people.html",
     "title": "People",
     "section": "",
-    "text": "Meet the researchers involved in the REVEAL project.\n\n\nProject leader, Professor, Department of Natural History, NTNU University Museum, Norwegian University of Science and Technology (NTNU)\nSpeed is an ecologist with broad experience looking at ecological responses to climate change across plant and animal taxa. He has experience of project management and in driving ecological analyses at large spatial and temporal scales. Speed has led research into ecological responses to climate change based on natural history collections at regional and global scales."
+    "text": "Project leader, Professor, Department of Natural History, NTNU University Museum, Norwegian University of Science and Technology (NTNU)\nSpeed is an ecologist with broad experience looking at ecological responses to climate change across plant and animal taxa. He has experience of project management and in driving ecological analyses at large spatial and temporal scales. Speed has led research into ecological responses to climate change based on natural history collections at regional and global scales."
   },
   {
-    "objectID": "people.html#project-team",
-    "href": "people.html#project-team",
+    "objectID": "people.html#project-leader",
+    "href": "people.html#project-leader",
     "title": "People",
     "section": "",
-    "text": "Meet the researchers involved in the REVEAL project.\n\n\nProject leader, Professor, Department of Natural History, NTNU University Museum, Norwegian University of Science and Technology (NTNU)\nSpeed is an ecologist with broad experience looking at ecological responses to climate change across plant and animal taxa. He has experience of project management and in driving ecological analyses at large spatial and temporal scales. Speed has led research into ecological responses to climate change based on natural history collections at regional and global scales."
+    "text": "Project leader, Professor, Department of Natural History, NTNU University Museum, Norwegian University of Science and Technology (NTNU)\nSpeed is an ecologist with broad experience looking at ecological responses to climate change across plant and animal taxa. He has experience of project management and in driving ecological analyses at large spatial and temporal scales. Speed has led research into ecological responses to climate change based on natural history collections at regional and global scales."
   },
   {
     "objectID": "people.html#collaborators",
@@ -53,20 +53,13 @@
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "title: “Publications”"
-  },
-  {
-    "objectID": "publications.html#reveal-publications",
-    "href": "publications.html#reveal-publications",
-    "title": "Publications",
-    "section": "Reveal Publications",
-    "text": "Reveal Publications\nPublications from the REVEAL project will be added here"
+    "text": "Publications from the REVEAL project will be added here.\n\n\n\nWilliamson, D.R., Prestø, T., Westergaard, K.B., Trascau, B.M., Vange, V., Hassel, K., Koch, W. and Speed, J.D.M. (2026).\nLong-term trends in global flowering phenology.\nNew Phytologist, 251(2), pp.707–720.\nDownload PDF [View DOI](https://doi.org/10.1111/nph.70139{.btn .btn-outline-secondary}\n\n\nWilliamson, D.R., Vange, V., Prestø, T., Brobakk, T.E., Ramfjord, H., González Roldán, N. and Speed, J.D.M. (2026).\nFlowering phenology of herbarium specimens reveals century-scale shifts in allergenic pollen seasonality.\nPlants, People, Planet.\nDownload PDF View DOI\n\n\nWilliamson, D.R., Hartop, E. and Speed, J.D.M. (2026).\nLearning from Digital Collections: Digitisation and Machine Learning for Large-Scale Museum Studies.\nBiodiversity Information Science and Standards, 10, e183404.\nDownload PDF View DOI"
   },
   {
     "objectID": "publications.html#previous-relevant-publications",
     "href": "publications.html#previous-relevant-publications",
     "title": "Publications",
-    "section": "Previous relevant publications",
-    "text": "Previous relevant publications\nWilliamson, D.R., Prestø, T., Westergaard, K.B., Trascau, B.M., Vange, V., Hassel, K., Koch, W. and Speed, J.D.M., (2026). Long‐term trends in global flowering phenology. New Phytologist, 251(2), pp.707-720.\n[Download PDF](publications/pdfs/Williamson et al 2025. Long term trends global flowering phenology NewPhyt.pdf){download=“Long term trends global flowering.pdf”} | [DOI](https://doi.org/10.1111/nph.70139)\nWilliamson, D.R., Vange, V., Prestø, T., Brobakk, T.E., Ramfjord, H., González Roldán, N. and Speed, J.D.M. (2026). Flowering phenology of herbarium specimens reveals century‐scale shifts in allergenic pollen seasonality. Plants, People, Planet.\n[Download PDF](publications/pdfs/Williamson et al 2026 Flowerings phenology of herbarium specimens reveals century-scale shifts in allegernic pollen seasonality.pdf){download=“pollen seasonality.pdf”} |\n[DOI](https://doi.org/10.1002/ppp3.70289)\nWilliamson D.R., Hartop E. & Speed J.D.M. (2026) Learning from Digital Collections: Digitisation and Machine Learning for Large-Scale Museum Studies. Biodiversity Information Science and Standards 10: e183404\n[Download PDF](publications/pdfs/Williamson Hartop Speed 2026 Learning from digital collections machine learning museum studies BISS.pdf)\n[DOI](https://doi.org/10.3897/biss.10.183404)"
+    "section": "",
+    "text": "Williamson, D.R., Prestø, T., Westergaard, K.B., Trascau, B.M., Vange, V., Hassel, K., Koch, W. and Speed, J.D.M. (2026).\nLong-term trends in global flowering phenology.\nNew Phytologist, 251(2), pp.707–720.\nDownload PDF [View DOI](https://doi.org/10.1111/nph.70139{.btn .btn-outline-secondary}\n\n\nWilliamson, D.R., Vange, V., Prestø, T., Brobakk, T.E., Ramfjord, H., González Roldán, N. and Speed, J.D.M. (2026).\nFlowering phenology of herbarium specimens reveals century-scale shifts in allergenic pollen seasonality.\nPlants, People, Planet.\nDownload PDF View DOI\n\n\nWilliamson, D.R., Hartop, E. and Speed, J.D.M. (2026).\nLearning from Digital Collections: Digitisation and Machine Learning for Large-Scale Museum Studies.\nBiodiversity Information Science and Standards, 10, e183404.\nDownload PDF View DOI"
   }
 ]

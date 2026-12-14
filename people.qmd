@@ -3,9 +3,7 @@ title: "People"
 editor: visual
 ---
 
-## Project team
-
-Meet the researchers involved in the REVEAL project.
+## Project Leader
 
 ### James D. M. Speed
 
