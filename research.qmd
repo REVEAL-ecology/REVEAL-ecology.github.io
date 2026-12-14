@@ -2,4 +2,16 @@
 title: "Research"
 ---
 
-Research updates will appear here soon 
+The REVEAL project is structured into five work packages (WP)
+
+WP1: Develop machine learning pipelines to extract ecological data from images of natural history specimens
+
+WP2: Investigate variation, trends and drivers of vegetation phenology at a global scale  
+
+WP3: Quantify leaf herbivory and pathogen load at global and centurial scales. 
+
+WP4: Investigate how climate change affect phenological synchrony and asynchrony between trophic levels globally
+
+WP5: Develop an index of climate sensitivity of ecosystems & identify regions with the highest sensitivity to change
+
+![Selection of herbarium specimens from the TRH herbarium NTNU.](images/ntnuherbspecs_selection.png){#fig-herbarium width="100%"}

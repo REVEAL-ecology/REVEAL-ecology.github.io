@@ -1,0 +1,45 @@
+---
+title: "Data and Code"
+---
+
+## Research repositories
+
+REVEAL develops computational approaches to investigate
+ecological change using natural history collections.
+
+Our research code, analysis workflows and associated
+documentation are available through GitHub. Data will be deposited in Zenodo. 
+
+### WP1 
+
+Develop machine learning pipelines to extract ecological data from images of natural history specimens
+
+Link to data and code to follow
+
+### WP2
+
+Investigate variation, trends and drivers of vegetation phenology at a global scale
+
+Link to data and code to follow
+
+### WP3 
+
+Quantify leaf herbivory and pathogen load at global and centurial scales. 
+
+Link to data and code to follow
+
+###WP4
+
+Investigate how climate change affect phenological synchrony and asynchrony between trophic levels globally
+
+Link to data and code to follow
+
+### WP5 
+
+Develop an index of climate sensitivity of ecosystems & identify regions with the highest sensitivity to change
+
+Link to data and code to follow
+
+
+![Euphaedra zaddachi collected in Malawi Museum of Comparative Zoology, Harvard University.](images/lepidoptera_malawi.png){#fig-herbarium width="100%"}
+[Link to specimen] (https://www.gbif.org/occurrence/search?view=gallery&taxonKey=6KD&taxonKey=B6L67&basisOfRecord=PRESERVED_SPECIMEN&continent=AFRICA&country=MW&entity=o_3042577699)

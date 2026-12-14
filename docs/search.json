@@ -4,21 +4,21 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "Research updates will appear here soon"
+    "text": "The REVEAL project is structured into five work packages (WP)\nWP1: Develop machine learning pipelines to extract ecological data from images of natural history specimens\nWP2: Investigate variation, trends and drivers of vegetation phenology at a global scale\nWP3: Quantify leaf herbivory and pathogen load at global and centurial scales.\nWP4: Investigate how climate change affect phenological synchrony and asynchrony between trophic levels globally\nWP5: Develop an index of climate sensitivity of ecosystems & identify regions with the highest sensitivity to change\n\n\n\n\n\n\nFigure 1: Selection of herbarium specimens from the TRH herbarium NTNU."
   },
   {
     "objectID": "people.html",
     "href": "people.html",
     "title": "People",
     "section": "",
-    "text": "Project leader, Professor, Department of Natural History, NTNU University Museum, Norwegian University of Science and Technology (NTNU)\nSpeed is an ecologist with broad experience looking at ecological responses to climate change across plant and animal taxa. He has experience of project management and in driving ecological analyses at large spatial and temporal scales. Speed has led research into ecological responses to climate change based on natural history collections at regional and global scales."
+    "text": "Professor, Department of Natural History, NTNU University Museum, Norwegian University of Science and Technology (NTNU)\nSpeed is an ecologist with broad experience looking at ecological responses to climate change across plant and animal taxa. He has experience of project management and in driving ecological analyses at large spatial and temporal scales. Speed has led research into ecological responses to climate change based on natural history collections at regional and global scales."
   },
   {
     "objectID": "people.html#project-leader",
     "href": "people.html#project-leader",
     "title": "People",
     "section": "",
-    "text": "Project leader, Professor, Department of Natural History, NTNU University Museum, Norwegian University of Science and Technology (NTNU)\nSpeed is an ecologist with broad experience looking at ecological responses to climate change across plant and animal taxa. He has experience of project management and in driving ecological analyses at large spatial and temporal scales. Speed has led research into ecological responses to climate change based on natural history collections at regional and global scales."
+    "text": "Professor, Department of Natural History, NTNU University Museum, Norwegian University of Science and Technology (NTNU)\nSpeed is an ecologist with broad experience looking at ecological responses to climate change across plant and animal taxa. He has experience of project management and in driving ecological analyses at large spatial and temporal scales. Speed has led research into ecological responses to climate change based on natural history collections at regional and global scales."
   },
   {
     "objectID": "people.html#collaborators",
@@ -40,6 +40,20 @@
     "title": "REVEAL",
     "section": "",
     "text": "Natural history collections are archives of life on earth. Billions of specimens collected over hundreds of years and from around the world provide a record of how nature has changed over time. Human-caused climate change has been going on for hundreds of years. Natural history collections, many of which are now digitalized, imaged and available online, are the best source of information to reveal how changing climate has affected nature across the planet.\nIn this project we will use computer vision and machine vision to analyse millions of images of specimens from around the world. We will extract key ecological information from these images, such as flowering dates of plants and interactions between species such as insect damage on leaves. This will allow us to reconstruct seasonal patterns across centuries and across the world. As climate change shifts the seasonal patterns of species, there is a major risk that species will no longer align in activity patterns, meaning that pollinating insects will miss flowers, and insect-eating birds will miss their food, potentially leading to ecological breakdown. We will investigate how the timing of plants, insects and migratory birds has shifted in response to changing climatic conditions over hundreds of years and worldwide.\nThe REVEAL project’s overall aims are to quantify the sensitivity of ecosystems around the world to climate change, identify which regions are most at risk, and predict future tipping points. By combining museum collections with computer vision and ecological analyses, we will gain a new window into both the past and future of life on Earth, revealing how our planet’s ecosystems respond to a changing climate on a global scale.\n\n\n\n\n\n\nFigure 1: Herbarium specimen from the National Herbarium and Botanical Gardens of Malawi."
+  },
+  {
+    "objectID": "code.html",
+    "href": "code.html",
+    "title": "Data and Code",
+    "section": "",
+    "text": "REVEAL develops computational approaches to investigate ecological change using natural history collections.\nOur research code, analysis workflows and associated documentation are available through GitHub. Data will be deposited in Zenodo.\n\n\nDevelop machine learning pipelines to extract ecological data from images of natural history specimens\nLink to data and code to follow\n\n\n\nInvestigate variation, trends and drivers of vegetation phenology at a global scale\nLink to data and code to follow\n\n\n\nQuantify leaf herbivory and pathogen load at global and centurial scales.\nLink to data and code to follow\n###WP4\nInvestigate how climate change affect phenological synchrony and asynchrony between trophic levels globally\nLink to data and code to follow\n\n\n\nDevelop an index of climate sensitivity of ecosystems & identify regions with the highest sensitivity to change\nLink to data and code to follow\n [Link to specimen] (https://www.gbif.org/occurrence/search?view=gallery&taxonKey=6KD&taxonKey=B6L67&basisOfRecord=PRESERVED_SPECIMEN&continent=AFRICA&country=MW&entity=o_3042577699)"
+  },
+  {
+    "objectID": "code.html#research-repositories",
+    "href": "code.html#research-repositories",
+    "title": "Data and Code",
+    "section": "",
+    "text": "REVEAL develops computational approaches to investigate ecological change using natural history collections.\nOur research code, analysis workflows and associated documentation are available through GitHub. Data will be deposited in Zenodo.\n\n\nDevelop machine learning pipelines to extract ecological data from images of natural history specimens\nLink to data and code to follow\n\n\n\nInvestigate variation, trends and drivers of vegetation phenology at a global scale\nLink to data and code to follow\n\n\n\nQuantify leaf herbivory and pathogen load at global and centurial scales.\nLink to data and code to follow\n###WP4\nInvestigate how climate change affect phenological synchrony and asynchrony between trophic levels globally\nLink to data and code to follow\n\n\n\nDevelop an index of climate sensitivity of ecosystems & identify regions with the highest sensitivity to change\nLink to data and code to follow\n [Link to specimen] (https://www.gbif.org/occurrence/search?view=gallery&taxonKey=6KD&taxonKey=B6L67&basisOfRecord=PRESERVED_SPECIMEN&continent=AFRICA&country=MW&entity=o_3042577699)"
   },
   {
     "objectID": "about.html",
