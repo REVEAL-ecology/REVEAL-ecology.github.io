@@ -5,9 +5,9 @@ project:
 website:
   title: "REVEAL"
   navbar:
-    background: "#234B3A"
-    foreground: "#FFFFFF"
-    pinned: true
+     background: "#064735"
+     foreground: "#FFFFFF"
+     pinned: true
     
     logo: images/RevealLogo.png
     logo-alt: "REVEAL project logo"

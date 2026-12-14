@@ -1,34 +1,33 @@
-/* css styles */
-/* ===================================
-   REVEAL WEBSITE COLOUR SCHEME
-   =================================== */
+/* ==================================
+   REVEAL WEBSITE DESIGN
+   ================================== */
 
-/* Colour definitions */
+/* Colour palette */
 
 :root {
-  --reveal-green: #234B3A;
+  --reveal-dark: #064735;
+  --reveal-green: #2F7948;
   --reveal-sage: #8BAA91;
   --reveal-cream: #F8F7F3;
-  --reveal-gold: #C4A46A;
-  --reveal-charcoal: #303A32;
+  --reveal-blue: #087DA5;
+  --reveal-orange: #C87819;
+  --reveal-text: #303A32;
 }
-
 
 /* Main page */
 
 body {
   background-color: var(--reveal-cream);
-  color: var(--reveal-charcoal);
+  color: var(--reveal-text);
   font-family: Arial, sans-serif;
   font-size: 17px;
   line-height: 1.7;
 }
 
-
 /* Navigation bar */
 
 .navbar {
-  background-color: var(--reveal-green);
+  background-color: var(--reveal-dark);
 }
 
 .navbar .nav-link {
@@ -36,14 +35,13 @@ body {
 }
 
 .navbar .nav-link:hover {
-  color: var(--reveal-gold);
+  color: #F4B75E;
 }
-
 
 /* Headings */
 
 h1, h2, h3, h4 {
-  color: var(--reveal-green);
+  color: var(--reveal-dark);
   font-weight: 600;
 }
 
@@ -57,18 +55,15 @@ h2 {
   border-bottom: 2px solid var(--reveal-sage);
 }
 
-
 /* Links */
 
 main a {
   color: var(--reveal-green);
-  text-decoration-color: var(--reveal-sage);
 }
 
 main a:hover {
-  color: #367A5A;
+  color: var(--reveal-blue);
 }
-
 
 /* Navigation logo */
 
@@ -77,8 +72,7 @@ main a:hover {
   width: auto;
 }
 
-
-/* Highlighted sections */
+/* Research highlight boxes */
 
 .research-highlight {
   background-color: #E4EDE5;
@@ -87,24 +81,33 @@ main a:hover {
   margin: 30px 0;
 }
 
+/* Research cards */
+
+.research-card {
+  background-color: white;
+  border-top: 4px solid var(--reveal-green);
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
 
 /* Buttons */
 
 .btn-primary {
-  background-color: var(--reveal-green);
-  border-color: var(--reveal-green);
+  background-color: var(--reveal-dark);
+  border-color: var(--reveal-dark);
   color: white;
 }
 
 .btn-primary:hover {
-  background-color: #367A5A;
-  border-color: #367A5A;
+  background-color: var(--reveal-green);
+  border-color: var(--reveal-green);
 }
-
 
 /* Footer */
 
 .nav-footer {
-  background-color: var(--reveal-green);
+  background-color: var(--reveal-dark);
   color: white;
 }
