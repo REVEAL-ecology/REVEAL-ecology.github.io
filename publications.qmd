@@ -2,7 +2,7 @@
 title: "Publications"
 ---
 
-# REVEAL Publications
+## REVEAL Publications
 
 Publications from the REVEAL project will be added here.
 
