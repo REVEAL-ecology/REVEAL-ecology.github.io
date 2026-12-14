@@ -2,7 +2,7 @@
 ---
 # REVEAL
 
-## Revealing global-scale climate sensitivity of ecological processes using natural history collectionss
+## Revealing global-scale climate sensitivity of ecological processes using natural history collections
 
 Natural history collections are archives of life on earth. Billions of specimens collected over hundreds of years and from around the world provide a record of how nature has changed over time. Human-caused climate change has been going on for hundreds of years. Natural history collections, many of which are now digitalized, imaged and available online, are the best source of information to reveal how changing climate has affected nature across the planet.
 
