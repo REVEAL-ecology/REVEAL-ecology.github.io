@@ -28,7 +28,7 @@ Quantify leaf herbivory and pathogen load at global and centurial scales.
 
 Link to data and code to follow
 
-###WP4
+### WP4
 
 Investigate how climate change affect phenological synchrony and asynchrony between trophic levels globally
 

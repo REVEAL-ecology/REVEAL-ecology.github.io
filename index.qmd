@@ -24,12 +24,15 @@ The REVEAL project is funded by the Research Council of Norway (Project 363028, 
 ![](images/NFRlogo.svg){width="60%"}
 
 The project is based at NTNU, with University of California Davis and University of Ottawa as partners. 
-
-
+ 
+  
+ 
 ![](images/INHlogo.png){width="60%"}
-
-
+ 
+ 
+ 
 ![](images/ucdlogo.png){width="60%"}
-
-
+ 
+  
+ 
 ![](images/uOttawalogo.png){width="60%"}
