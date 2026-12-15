@@ -1,4 +1,5 @@
 ---
+title: "REVEAL"
 ---
 # REVEAL
 
@@ -12,6 +13,19 @@ The REVEAL project’s overall aims are to quantify the sensitivity of ecosystem
 
 
 ![Herbarium specimen from the National Herbarium and Botanical Gardens of Malawi.](images/herbspec1.jpg){#fig-herbarium width="70%"}
+
+## Funding and partners
+
+The REVEAL project is funded by the Research Council of Norway (Project 363028, 2026-2030). 
+
+
+![](images/NFRlogo.svg){width="60%"}
+
+The project is based at NTNU, with University of California Davis and University of Ottawa as partners. 
+
+![](images/INHlogo.png){width="60%"}
+![](images/ucdlogo.png){width="60%"}
+![](images/uOttawalogo.png){width="60%"}
 ---
 
 ```{r}

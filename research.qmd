@@ -14,4 +14,4 @@ WP4: Investigate how climate change affect phenological synchrony and asynchrony
 
 WP5: Develop an index of climate sensitivity of ecosystems & identify regions with the highest sensitivity to change
 
-![Selection of herbarium specimens from the TRH herbarium NTNU.](images/ntnuherbspecs_selection.png){#fig-herbarium width="100%"}
+![Selection of herbarium specimens from the TRH herbarium NTNU.](images/ntnuherbspecs_selection.png){width="100%"}
