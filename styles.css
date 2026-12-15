@@ -28,6 +28,8 @@ body {
 
 .navbar {
   background-color: var(--reveal-dark);
+  padding-top: 15px;
+  padding-bottom: 15px;
 }
 
 .navbar .nav-link {
