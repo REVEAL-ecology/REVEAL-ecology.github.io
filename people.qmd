@@ -23,6 +23,8 @@ Associate Professor University of Ottawa
 
 ![Heather Kharouba](images/HK.jpg){width="70%"}
 
+---
+
 ### Emily Meineke 
 
 Associate Professor University of California Davis (UCD) 
@@ -31,12 +33,15 @@ Associate Professor University of California Davis (UCD)
 
 ![Emily Meineke](images/EM.webp){width="70%"}
 
+---
+
 ### Tommy Prestø
 
 [Prestø](https://www.ntnu.edu/employees/tommy.presto) is the collections manager for the TRH herbarium at NTNU. He is closely involved in herbarium-based research in botany and ecology. 
 
 ![Tommy Prestø](images/TP.jpg){width="70%"}
 
+---
 
 ### Kristine B. Westergaard 
 
@@ -46,12 +51,16 @@ Associate Professor NTNU Department of Natural History
 
 ![Kristine B. Westergaard](images/KW.jpg){width="70%"}
 
+---
+
 ### David R. Williamson 
 Postdoc/Researcher NTNU Department of Natural History 
 
 [Williamson](https://www.ntnu.edu/employees/david.williamson) is a data scientist with focus on machine vision. Williamson is an early career scientist with clear expertise in applying machine learning to images of biological specimens, including images of natural history specimens. He will be engaged as a researcher at in this project at NTNU and will visit UCD.
 
 ![David R. Williamson](images/drw.jpg){width="70%"}
+
+---
 
 ### Frode Ødegaard 
 
@@ -60,6 +69,8 @@ Associate Professor NTNU Department of Natural History
 [Ødegaard](https://www.ntnu.edu/employees/frode.odegaard) is an experienced entomologist with field and natural history collection experience. His research and outreach activities span tropical to tundra ecosystems and he has a lot of experience with popular dissemination of science.  
 
 ![Frode Ødegaard](images/FØ.jpg){width="70%"}
+
+---
 
 ### PhD student (to be appointed) 
 
