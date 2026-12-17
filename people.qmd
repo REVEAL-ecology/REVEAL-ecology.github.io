@@ -21,7 +21,7 @@ Associate Professor University of Ottawa
 
 [Kharouba](https://www.uottawa.ca/faculty-science/professors/heather-kharouba) is a leading researcher studying global change impacts on biodiversity. She focuses on phenological dynamics, plant-herbivore interactions and mismatches and is experienced in using natural history collections to address ecological questions.
 
-![Heather Kharouba](images/HK.png){width="70%"}
+![Heather Kharouba](images/HK.jpg){width="70%"}
 
 ### Emily Meineke 
 
@@ -29,7 +29,7 @@ Associate Professor University of California Davis (UCD)
 
 [Meineke](https://entomology.ucdavis.edu/people/emily-meineke) has a wealth of experience in using natural history collections for ecological analyses, including plant-herbivore interactions and phenology. She will bring vital expertise in using machine learning to annotate herbarium images for ecological inference to the project and was a collaborator in developing the exhibition “Thoreau’s flowers” that will be used as a basis for the museum exhibition planned as dissemination in this project.
 
-![Emily Meineke](images/EM.png){width="70%"}
+![Emily Meineke](images/EM.webp){width="70%"}
 
 ### Tommy Prestø
 
@@ -44,14 +44,14 @@ Associate Professor NTNU Department of Natural History
 
 [Westergaard](https://www.ntnu.edu/employees/kristine.b.westergaard) is a highly experienced botanist and curator of the vascular plant herbarium TRH. Westergaard has extensive experience analysing large multispecies datasets on plant diversity in both biosystematics and vegetation ecology. She will also bring expertise in communicating research to a wider audience.
 
-![Kristine B. Westergaard](images/KBW.jpg){width="70%"}
+![Kristine B. Westergaard](images/KW.jpg){width="70%"}
 
 ### David R. Williamson 
 Postdoc/Researcher NTNU Department of Natural History 
 
 [Williamson](https://www.ntnu.edu/employees/david.williamson) is a data scientist with focus on machine vision. Williamson is an early career scientist with clear expertise in applying machine learning to images of biological specimens, including images of natural history specimens. He will be engaged as a researcher at in this project at NTNU and will visit UCD.
 
-![David R. Williamson](images/DRW.png){width="70%"}
+![David R. Williamson](images/drw.jpg){width="70%"}
 
 ### Frode Ødegaard 
 
@@ -59,7 +59,7 @@ Associate Professor NTNU Department of Natural History
 
 [Ødegaard](https://www.ntnu.edu/employees/frode.odegaard) is an experienced entomologist with field and natural history collection experience. His research and outreach activities span tropical to tundra ecosystems and he has a lot of experience with popular dissemination of science.  
 
-![Frode Ødegaard](images/FØ.png){width="70%"}
+![Frode Ødegaard](images/FØ.jpg){width="70%"}
 
 ### PhD student (to be appointed) 
 
